@@ -1,0 +1,7 @@
+# ThelaGari report — default settings.
+# Safe to commit to git: defaults only, never a password or key.
+
+source: ../ostad-de-bootcamp/module-06/data/sales_week3.csv
+top: 5
+by: revenue
+group: item
